@@ -1,0 +1,14 @@
+name: KeepTotem
+version: 1.0.0
+main: example.keeptotem.KeepTotem
+api-version: '1.21'
+description: 持っていると死亡時にキープインベントリが発動し、1個消費されるアイテム
+commands:
+  keeptotem:
+    description: 守護のトーテムを配布します
+    usage: /keeptotem give [プレイヤー名] [個数]
+    permission: keeptotem.give
+permissions:
+  keeptotem.give:
+    description: 守護のトーテムを配布できる
+    default: op
